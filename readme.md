@@ -76,6 +76,7 @@
 - [OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper) - Dictation app for macOS. (FOSS)
 - [Screenpipe](https://screenpipe.com) - Local screen and audio recording with Whisper transcription. (Source-available)
 
+- [Knovum](https://github.com/madebyzan/knovum) - Desktop knowledge workspace with local transcription, speaker diarization and burned-in subtitles for macOS and Windows. (FOSS)
 ## Web apps
 
 <!-- ### Hosted and self-hosted -->
